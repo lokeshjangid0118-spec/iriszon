@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Header - Complete</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ========== DESKTOP HEADER ========== -->
+    <header class="border-bottom bg-white Desktop-header d-none d-lg-block sticky-top">
+        <div class="container px-4">
+            <div class="row align-items-center py-2">
+                <!-- Logo -->
+                <div class="col-2">
+                    <a href="#" class="navbar-brand d-flex align-items-center">
+                        <img src="assets/image/irizonfinal.png" width="70px" alt="logo">
+                    </a>
+                </div>
+
+                <!-- Search -->
+                <div class="col-6">
+                    <form class="d-flex">
+                        <div class="input-group">
+                            <span class="input-group-text bg-white border-end-0">
+                                <i class="bi bi-search"></i>
+                            </span>
+                            <input type="text" class="form-control border-start-0"
+                                placeholder="Try Saree, Kurti or Search by Product Code">
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Right side links/icons -->
+                <div class="col-4">
+                    <div class="d-flex align-items-center justify-content-end gap-4">
+                        <a href="#" class="btn Supplier-btn">
+                            <span class="small">Become a Supplier</span>
+                        </a>
+
+                        <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                            <i class="bi bi-person fs-5 me-1"></i>
+                            <span class="small">Profile</span>
+                        </a>
+
+                        <a href="#" class="text-decoration-none text-dark d-flex align-items-center">
+                            <i class="bi bi-cart fs-5 me-1"></i>
+                            <span class="small">Cart</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category Navigation with Horizontal Scroll -->
+        <nav class="border-top border-bottom" aria-label="Product Categories">
+            <div class="container-fluid px-4">
+                <div class="category-scroll-wrapper">
+                    <ul class="category-nav-list py-2">
+                        <!-- Category 1: Women Fashion -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#" aria-haspopup="true">Women Fashion</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Ethnic Wear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Sarees</a></li>
+                                                <li><a href="#">Kurtis</a></li>
+                                                <li><a href="#">Salwar Suits</a></li>
+                                                <li><a href="#">Lehenga</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Western Wear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Dresses</a></li>
+                                                <li><a href="#">Tops</a></li>
+                                                <li><a href="#">Jeans</a></li>
+                                                <li><a href="#">Skirts</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Footwear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Heels</a></li>
+                                                <li><a href="#">Flats</a></li>
+                                                <li><a href="#">Sandals</a></li>
+                                                <li><a href="#">Sneakers</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Accessories</a></h6>
+                                            <ul>
+                                                <li><a href="#">Bags</a></li>
+                                                <li><a href="#">Jewelry</a></li>
+                                                <li><a href="#">Watches</a></li>
+                                                <li><a href="#">Sunglasses</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Category 2: Men Fashion -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Men Fashion</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Topwear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Shirts</a></li>
+                                                <li><a href="#">T-Shirts</a></li>
+                                                <li><a href="#">Kurtas</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Bottomwear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Jeans</a></li>
+                                                <li><a href="#">Trousers</a></li>
+                                                <li><a href="#">Shorts</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Footwear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Casual Shoes</a></li>
+                                                <li><a href="#">Formal Shoes</a></li>
+                                                <li><a href="#">Sneakers</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Accessories</a></h6>
+                                            <ul>
+                                                <li><a href="#">Watches</a></li>
+                                                <li><a href="#">Belts</a></li>
+                                                <li><a href="#">Wallets</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                        <!-- Category 3: Kids -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Kids</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-4 mega-menu-column">
+                                            <h6><a href="#">Boys Clothing</a></h6>
+                                            <ul>
+                                                <li><a href="#">T-Shirts</a></li>
+                                                <li><a href="#">Shirts</a></li>
+                                                <li><a href="#">Jeans</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4 mega-menu-column">
+                                            <h6><a href="#">Girls Clothing</a></h6>
+                                            <ul>
+                                                <li><a href="#">Dresses</a></li>
+                                                <li><a href="#">Tops</a></li>
+                                                <li><a href="#">Skirts</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4 mega-menu-column">
+                                            <h6><a href="#">Toys & Games</a></h6>
+                                            <ul>
+                                                <li><a href="#">Action Figures</a></li>
+                                                <li><a href="#">Dolls</a></li>
+                                                <li><a href="#">Board Games</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Category 4: Electronics -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Electronics</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Mobiles</a></h6>
+                                            <ul>
+                                                <li><a href="#">Smartphones</a></li>
+                                                <li><a href="#">Feature Phones</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Laptops</a></h6>
+                                            <ul>
+                                                <li><a href="#">Gaming Laptops</a></li>
+                                                <li><a href="#">Business Laptops</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Audio</a></h6>
+                                            <ul>
+                                                <li><a href="#">Headphones</a></li>
+                                                <li><a href="#">Speakers</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Accessories</a></h6>
+                                            <ul>
+                                                <li><a href="#">Chargers</a></li>
+                                                <li><a href="#">Cables</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Category 5: Home & Living -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Home & Living</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Furniture</a></h6>
+                                            <ul>
+                                                <li><a href="#">Sofa</a></li>
+                                                <li><a href="#">Beds</a></li>
+                                                <li><a href="#">Tables</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Home Decor</a></h6>
+                                            <ul>
+                                                <li><a href="#">Wall Art</a></li>
+                                                <li><a href="#">Curtains</a></li>
+                                                <li><a href="#">Cushions</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Kitchen</a></h6>
+                                            <ul>
+                                                <li><a href="#">Cookware</a></li>
+                                                <li><a href="#">Utensils</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-3 mega-menu-column">
+                                            <h6><a href="#">Lighting</a></h6>
+                                            <ul>
+                                                <li><a href="#">Lamps</a></li>
+                                                <li><a href="#">LED Lights</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Category 6: Beauty -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Beauty</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-4 mega-menu-column">
+                                            <h6><a href="#">Makeup</a></h6>
+                                            <ul>
+                                                <li><a href="#">Lipstick</a></li>
+                                                <li><a href="#">Foundation</a></li>
+                                                <li><a href="#">Eyeliner</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4 mega-menu-column">
+                                            <h6><a href="#">Skincare</a></h6>
+                                            <ul>
+                                                <li><a href="#">Face Wash</a></li>
+                                                <li><a href="#">Moisturizer</a></li>
+                                                <li><a href="#">Serum</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-4 mega-menu-column">
+                                            <h6><a href="#">Haircare</a></h6>
+                                            <ul>
+                                                <li><a href="#">Shampoo</a></li>
+                                                <li><a href="#">Conditioner</a></li>
+                                                <li><a href="#">Hair Oil</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- Category 7: Sports -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Sports & Fitness</a>
+                            <div class="mega-menu-dropdown">
+                                <div class="container">
+                                    <div class="row">
+                                        <div class="col-md-6 mega-menu-column">
+                                            <h6><a href="#">Fitness Equipment</a></h6>
+                                            <ul>
+                                                <li><a href="#">Dumbbells</a></li>
+                                                <li><a href="#">Yoga Mat</a></li>
+                                                <li><a href="#">Treadmill</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="col-md-6 mega-menu-column">
+                                            <h6><a href="#">Sports Wear</a></h6>
+                                            <ul>
+                                                <li><a href="#">Track Pants</a></li>
+                                                <li><a href="#">Sports Shoes</a></li>
+                                                <li><a href="#">Gym T-Shirts</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+
+                        <!-- More categories for horizontal scroll demonstration -->
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Books & Stationery</a>
+                        </li>
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Grocery</a>
+                        </li>
+                        <li class="nav-item mega-menu-container">
+                            <a class="category-link" href="#">Toys & Games</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========== MOBILE HEADER ========== -->
+    <header class="mobile-header-menu d-block d-lg-none sticky-top">
+        <div class="container-fluid">
+            <nav class="navbar navbar-light bg-white border-bottom p-2">
+                <div class="d-flex align-items-center justify-content-between w-100">
+                    <button class="btn border-0" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileMenuSidebar" aria-label="Open menu">
+                        <i class="bi bi-list fs-3"></i>
+                    </button>
+                    <a class="navbar-brand mx-auto mb-0" href="/">
+                        <img src="https://via.placeholder.com/50x40?text=LOGO" width="50px" alt="logo">
+                    </a>
+                    <div class="d-flex gap-2">
+                        <button class="btn border-0 text-danger">
+                            <i class="bi bi-heart-fill fs-5"></i>
+                        </button>
+                        <button class="btn border-0">
+                            <i class="bi bi-cart3 fs-5"></i>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Search Bar Section (Below Mobile Header) -->
+    <section class="search-section d-block d-lg-none">
+        <div class="container-fluid">
+            <div class="search-box">
+                <i class="bi bi-search search-icon"></i>
+                <input type="text" class="form-control" placeholder="Search for Sarees, Kurtis, Cosmetics, etc.">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MOBILE OFF-CANVAS MENU ========== -->
+    <div class="offcanvas offcanvas-start mobile-header-menu" tabindex="-1" id="mobileMenuSidebar"
+        aria-labelledby="mobileMenuLabel">
+        <div class="offcanvas-header">
+            <button type="button" class="btn border-0" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x fs-1"></i>
+            </button>
+            <img src="https://via.placeholder.com/50x40?text=LOGO" width="50" alt="Logo" id="mobileMenuLabel">
+            <div style="width:40px;"></div>
+        </div>
+
+        <div class="offcanvas-body p-0">
+            <div class="accordion accordion-flush" id="categoryAccordion">
+                <!-- Accordion Item 1: Women Fashion -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading1">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="cat-img-box-small">
+                                    <img src="https://via.placeholder.com/30?text=W" alt="Women Fashion">
+                                </div>
+                                <span>Women Fashion</span>
+                            </div>
+                        </button>
+                    </h2>
+                    <div id="collapse1" class="accordion-collapse collapse" aria-labelledby="heading1"
+                        data-bs-parent="#categoryAccordion">
+                        <div class="accordion-body p-2">
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Ethnic Wear</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">Sarees</a></li>
+                                    <li><a href="#">Kurtis</a></li>
+                                    <li><a href="#">Salwar Suits</a></li>
+                                    <li><a href="#">Lehenga</a></li>
+                                </ul>
+                            </div>
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Western Wear</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">Dresses</a></li>
+                                    <li><a href="#">Tops</a></li>
+                                    <li><a href="#">Jeans</a></li>
+                                    <li><a href="#">Skirts</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 2: Men Fashion -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading2">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="cat-img-box-small">
+                                    <img src="https://via.placeholder.com/30?text=M" alt="Men Fashion">
+                                </div>
+                                <span>Men Fashion</span>
+                            </div>
+                        </button>
+                    </h2>
+                    <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="heading2"
+                        data-bs-parent="#categoryAccordion">
+                        <div class="accordion-body p-2">
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Topwear</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">Shirts</a></li>
+                                    <li><a href="#">T-Shirts</a></li>
+                                    <li><a href="#">Kurtas</a></li>
+                                </ul>
+                            </div>
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Bottomwear</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">Jeans</a></li>
+                                    <li><a href="#">Trousers</a></li>
+                                    <li><a href="#">Shorts</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 3: Kids -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading3">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="cat-img-box-small">
+                                    <img src="https://via.placeholder.com/30?text=K" alt="Kids">
+                                </div>
+                                <span>Kids</span>
+                            </div>
+                        </button>
+                    </h2>
+                    <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="heading3"
+                        data-bs-parent="#categoryAccordion">
+                        <div class="accordion-body p-2">
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Boys Clothing</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">T-Shirts</a></li>
+                                    <li><a href="#">Shirts</a></li>
+                                    <li><a href="#">Jeans</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 4: Electronics -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading4">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="cat-img-box-small">
+                                    <img src="https://via.placeholder.com/30?text=E" alt="Electronics">
+                                </div>
+                                <span>Electronics</span>
+                            </div>
+                        </button>
+                    </h2>
+                    <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4"
+                        data-bs-parent="#categoryAccordion">
+                        <div class="accordion-body p-2">
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Mobiles</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">Smartphones</a></li>
+                                    <li><a href="#">Feature Phones</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Item 5: Home & Living -->
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="heading5">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                            <div class="d-flex align-items-center gap-2">
+                                <div class="cat-img-box-small">
+                                    <img src="https://via.placeholder.com/30?text=H" alt="Home">
+                                </div>
+                                <span>Home & Living</span>
+                            </div>
+                        </button>
+                    </h2>
+                    <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="heading5"
+                        data-bs-parent="#categoryAccordion">
+                        <div class="accordion-body p-2">
+                            <div class="subcategory-block mb-3">
+                                <h6 class="subcategory-mobile-title">
+                                    <a href="#">Furniture</a>
+                                </h6>
+                                <ul class="childcategory-list">
+                                    <li><a href="#">Sofa</a></li>
+                                    <li><a href="#">Beds</a></li>
+                                    <li><a href="#">Tables</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== MOBILE BOTTOM NAVIGATION BAR ========== -->
+    <nav class="mobile-bottom-bar d-block d-lg-none" aria-label="Mobile Navigation">
+        <ul class="nav">
+            <li class="nav-item">
+                <a class="nav-link active" href="/" aria-label="Home">
+                    <i class="bi bi-house-door-fill nav-icon"></i>
+                    <span class="nav-label">Home</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="Shop">
+                    <i class="bi bi-grid-fill nav-icon"></i>
+                    <span class="nav-label">Shop</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="Cart">
+                    <i class="bi bi-cart-fill nav-icon"></i>
+                    <span class="nav-label">Cart</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="Wishlist">
+                    <i class="bi bi-heart-fill nav-icon"></i>
+                    <span class="nav-label">Wishlist</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="#" aria-label="Profile">
+                    <i class="bi bi-person-fill nav-icon"></i>
+                    <span class="nav-label">Profile</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Demo Content -->
+    <div class="container mt-5 mb-5">
+        <h2 class="text-center mb-4">Welcome to E-Commerce Store</h2>
+        <p class="text-center">This is a complete header implementation with desktop and mobile views.</p>
+        <div style="height: 1000px;"></div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/js/mine.js"></script>
+
+</body>
+
+</html>
